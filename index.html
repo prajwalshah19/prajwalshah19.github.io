@@ -5,9 +5,30 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Prajwal Shah</title>
-    <script type="module" crossorigin src="/assets/index-Cs-uMmAe.js"></script>
+    <script>
+      // Runs before the app mounts so React Router sees the final URL.
+      (function (l) {
+        // 1. GitHub Pages has no SPA fallback, so 404.html encodes the real
+        //    path as ?/some/path and redirects here. Restore it.
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          history.replaceState(null, '', l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+        // 2. The site used a HashRouter until Dec 2026; keep #/path links working.
+        if (l.hash.indexOf('#/') === 0) {
+          history.replaceState(null, '', l.pathname.replace(/\/$/, '') + l.hash.slice(1));
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="/assets/index-DvUEOIwL.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/chunk-BEqpzyXh.js">
-    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BFHTAqYS.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-CJGOq7vC.js">
     <link rel="stylesheet" crossorigin href="/assets/index-D8TiwywD.css">
   </head>
   <body>

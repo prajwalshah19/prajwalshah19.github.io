@@ -1,4 +1,4 @@
-import{t as e}from"./jsx-runtime-BFHTAqYS.js";import{n as t}from"./useRequest-v96Hhzu6.js";var n=`
+import{t as e}from"./jsx-runtime-CJGOq7vC.js";import{n as t}from"./useRequest-k_F1FF-d.js";var n=`
   _id,
   title,
   slug,

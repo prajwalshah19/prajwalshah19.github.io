@@ -1,4 +1,4 @@
-import"./chunk-BEqpzyXh.js";import{d as e,t}from"./jsx-runtime-BFHTAqYS.js";import{n,r,t as i}from"./useRequest-v96Hhzu6.js";import{t as a}from"./RequestError-bcH4I7TN.js";import{t as o}from"./dist-CPndh5kw.js";import{t as s}from"./ExperienceList-BkMYrVtr.js";e();var c=async()=>n.fetch(`*[_type == "richText" && label == "about"][0]{
+import"./chunk-BEqpzyXh.js";import{d as e,t}from"./jsx-runtime-CJGOq7vC.js";import{n,r,t as i}from"./useRequest-k_F1FF-d.js";import{t as a}from"./RequestError-yXjrUpEt.js";import{t as o}from"./dist-CVpLVyVt.js";import{t as s}from"./ExperienceList-DmY5Y43g.js";e();var c=async()=>n.fetch(`*[_type == "richText" && label == "about"][0]{
       _id,
       label,
       content

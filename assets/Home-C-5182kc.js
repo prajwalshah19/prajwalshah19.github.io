@@ -1,4 +1,4 @@
-import"./chunk-BEqpzyXh.js";import{d as e,t}from"./jsx-runtime-CJGOq7vC.js";import{n,r,t as i}from"./useRequest-k_F1FF-d.js";import{t as a}from"./InlineArrow-dxslHKRd.js";import{t as o}from"./RequestError-BGow_IGI.js";import{r as s}from"./articleData-BGrBdbJV.js";import{n as c,t as l}from"./dist-DAgowvkw.js";import{n as u,t as d}from"./CollectionRow-BUFBBcvC.js";e();var f=async()=>n.fetch(`*[defined(slug.current) && defined(date) && (_type == "project" || (${s} && comingSoon != true))] | order(date desc, _id asc)[0...3] {
+import"./chunk-BEqpzyXh.js";import{d as e,t}from"./jsx-runtime-CJGOq7vC.js";import{n,r,t as i}from"./useRequest-k_F1FF-d.js";import{t as a}from"./InlineArrow-dxslHKRd.js";import{t as o}from"./RequestError-BGow_IGI.js";import{r as s}from"./articleData-Uo9QvEXy.js";import{n as c,t as l}from"./dist-DAgowvkw.js";import{n as u,t as d}from"./CollectionRow-BUFBBcvC.js";e();var f=async()=>n.fetch(`*[defined(slug.current) && defined(date) && (_type == "project" || (${s} && comingSoon != true))] | order(date desc, _id asc)[0...3] {
     _id, _type, date,
     "title": coalesce(title, name),
     "slug": slug.current,

@@ -1,4 +1,4 @@
-import{a as e}from"./chunk-BEqpzyXh.js";import{d as t,i as n,t as r}from"./jsx-runtime-CJGOq7vC.js";import{t as i}from"./arrow-right-_p1RWAHH.js";import{n as a,r as o,t as s}from"./useRequest-k_F1FF-d.js";import{n as c,t as l}from"./dist-CVpLVyVt.js";var u=async()=>await a.fetch(`*[_type == "experience"] | order(date desc){
+import{a as e}from"./chunk-BEqpzyXh.js";import{d as t,i as n,t as r}from"./jsx-runtime-CJGOq7vC.js";import{t as i}from"./arrow-right-_p1RWAHH.js";import{n as a,r as o,t as s}from"./useRequest-k_F1FF-d.js";import{n as c,t as l}from"./dist-DAgowvkw.js";var u=async()=>await a.fetch(`*[_type == "experience"] | order(date desc){
       _id,
       dateRange,
       company,

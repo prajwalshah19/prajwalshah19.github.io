@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CJGOq7vC.js";import{r as t}from"./useRequest-k_F1FF-d.js";var n=e(),r=()=>(0,n.jsxs)(`span`,{className:`relative ml-[0.15em] pl-[0.95em]`,"aria-hidden":`true`,children:[`⁠`,(0,n.jsx)(t,{className:`absolute left-0 bottom-[0.1em] w-[0.95em] h-[0.95em]`})]});export{r as t};

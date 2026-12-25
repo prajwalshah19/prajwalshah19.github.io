@@ -9,4 +9,4 @@ import{n as e}from"./useRequest-k_F1FF-d.js";var t=`_type == "article" && !(slug
       link,
       comingSoon,
       content
-    }`;return await e.fetch(r,{slug:n})};export{n,r as t};
+    }`;return await e.fetch(r,{slug:n})};export{n,t as r,r as t};

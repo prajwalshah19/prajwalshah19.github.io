@@ -1,4 +1,4 @@
-import{t as e}from"./jsx-runtime-CJGOq7vC.js";import{n as t}from"./useRequest-k_F1FF-d.js";import{n}from"./articleData-Uo9QvEXy.js";import{n as r,t as i}from"./dist-DAgowvkw.js";import{n as a,t as o}from"./CollectionRow-BUFBBcvC.js";import{n as s}from"./projectData-GEPOvyLo.js";var c=async()=>await t.fetch(`*[_type == "experience"] | order(date desc){
+import{t as e}from"./jsx-runtime-CJGOq7vC.js";import{n as t}from"./useRequest-k_F1FF-d.js";import{n}from"./articleData-BGrBdbJV.js";import{n as r,t as i}from"./dist-DAgowvkw.js";import{n as a,t as o}from"./CollectionRow-BUFBBcvC.js";import{n as s}from"./projectData-GEPOvyLo.js";var c=async()=>await t.fetch(`*[_type == "experience"] | order(date desc){
       _id,
       dateRange,
       company,
